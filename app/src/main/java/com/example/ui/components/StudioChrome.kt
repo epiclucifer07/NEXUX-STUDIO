@@ -594,7 +594,7 @@ fun StudioSidebarContent(
                 Column(modifier = Modifier.weight(1f)) {
                     Text("NEXUS STUDIO", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     Text(
-                        "Made by epic_lucifer45",
+                        "Made by epiclucifer07",
                         style = MaterialTheme.typography.labelSmall,
                         color = StudioCyan
                     )
@@ -880,7 +880,7 @@ fun StudioBottomStatusBar(
                         modifier = Modifier.size(14.dp)
                     )
                     Text(
-                        text = if (activeTab == null) "Made by epic_lucifer45 • Offline • ${ToolsEngine.formatFileSize(uiState.localStorageBytes)}"
+                        text = if (activeTab == null) "Made by epiclucifer07 • Offline • ${ToolsEngine.formatFileSize(uiState.localStorageBytes)}"
                         else if (activeTab.isDirty) "Unsaved • ${uiState.statusMessage}"
                         else "Offline • Saved • ${ToolsEngine.formatFileSize(uiState.localStorageBytes)}",
                         style = MaterialTheme.typography.labelSmall,

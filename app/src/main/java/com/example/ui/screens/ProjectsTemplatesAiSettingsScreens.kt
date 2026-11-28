@@ -435,10 +435,10 @@ fun SettingsWorkspaceScreen(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text("About NEXUS Studio", style = MaterialTheme.typography.titleMedium)
-                    Text("Made by epic_lucifer45", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                    Text("Made by epiclucifer07", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                     Text("100% Offline • On-Device Creative & Productivity Suite", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-                Icon(Icons.Rounded.Verified, contentDescription = "Made by epic_lucifer45", tint = MaterialTheme.colorScheme.primary)
+                Icon(Icons.Rounded.Verified, contentDescription = "Made by epiclucifer07", tint = MaterialTheme.colorScheme.primary)
             }
         }
     }

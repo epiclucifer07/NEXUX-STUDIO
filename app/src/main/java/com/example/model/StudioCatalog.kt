@@ -15,7 +15,7 @@ object StudioCatalog {
             description = "Structured report with summary, findings, and next steps.",
             starterContent = """
                 # Project Status Report
-                **Author:** epic_lucifer45  
+                **Author:** epiclucifer07  
                 **Date:** Local Draft
                 
                 ## 1. Executive Summary
@@ -59,7 +59,7 @@ object StudioCatalog {
             targetTab = StudioTab.DOCUMENTS,
             description = "Crisp one-page CV with experience, skills, and education.",
             starterContent = """
-                # epic_lucifer45
+                # epiclucifer07
                 Creator & Developer • Local Portfolio
                 
                 ## Experience

@@ -1,8 +1,18 @@
 # NEXUS Studio
 
-**Made by `epic_lucifer45`**
+**Made by `epiclucifer07`**
 
 NEXUS Studio is a **100% offline** Android creative and productivity suite built with Kotlin and Jetpack Compose. It brings together 16 dedicated workspaces, simultaneous multi-tab file editing, broad local file format compatibility, streamlined media tools, and an optional on-device assistant—with zero internet permission and no cloud dependency.
+
+---
+
+## Direct Android APK Download
+
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/epiclucifer07/<REPO>/releases/latest/download/app-debug.apk)
+
+- **Direct APK Link (GitHub Releases):** [`https://github.com/epiclucifer07/<REPO>/releases/latest/download/app-debug.apk`](https://github.com/epiclucifer07/<REPO>/releases/latest/download/app-debug.apk)
+- **Automated CI/CD:** Push a version tag (`git tag v1.0.0 && git push origin v1.0.0`) after exporting this repository to GitHub (`epiclucifer07/<REPO>`) and `.github/workflows/release.yml` will automatically compile and attach `app-debug.apk` to the release.
+- *(Replace `<REPO>` with your GitHub repository name, e.g. `nexus-studio`.)*
 
 ---
 
