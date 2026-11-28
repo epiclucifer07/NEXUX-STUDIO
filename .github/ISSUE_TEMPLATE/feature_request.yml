@@ -1,0 +1,29 @@
+name: Feature Request
+description: Propose a new offline tool, workspace enhancement, or format improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        NEXUS Studio stays **100% offline** with zero cloud lock-in. Describe how your feature fits an offline workflow!
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Which workspace tab, controls, or file formats should this involve?
+    validations:
+      required: true
+  - type: checkboxes
+    id: offline_check
+    attributes:
+      label: Compatibility Check
+      options:
+        - label: This feature can work 100% offline without adding INTERNET permission.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & FAQ
+    url: https://github.com/epiclucifer07/nexus-studio/blob/main/docs/faq.md
+    about: Check answers for file formats, offline privacy, and installation.
+  - name: Security Vulnerability Report
+    url: https://github.com/epiclucifer07/nexus-studio/blob/main/SECURITY.md
+    about: Please do not report security issues publicly—follow SECURITY.md.

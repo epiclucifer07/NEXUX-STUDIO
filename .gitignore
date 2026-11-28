@@ -1,18 +1,33 @@
+# Build & IDE artifacts
 *.iml
-.gradle
-.kotlin
+.gradle/
+.kotlin/
 /local.properties
-/.idea/caches
-/.idea/libraries
+local.properties
+/.idea/caches/
+/.idea/libraries/
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+Thumbs.db
+/build/
+/app/build/
+/.build-outputs/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets & private signing keys (NEVER commit)
 .env
-debug.keystore
+*.jks
+*.keystore
+!debug.keystore.base64
+key.properties
+
+# Keep prebuilt release APKs inside /release/ for direct download
+!release/
+!release/*.apk
+!release/SHA256SUMS.txt
+!release/README.md
