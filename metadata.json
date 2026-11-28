@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Studio",
+  "description": "Universal offline creative & productivity workspace with multi-tab editing, broad format support, dedicated tools, and local AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

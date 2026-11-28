@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NEXUS Studio</string>
+    <string name="tagline_offline">Offline Universal Studio</string>
+    <string name="action_open_file">Open File</string>
+    <string name="action_save">Save</string>
+    <string name="action_export">Export</string>
+</resources>
