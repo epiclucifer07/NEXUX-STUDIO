@@ -425,6 +425,22 @@ fun SettingsWorkspaceScreen(
                 }
             }
         }
+
+        // About & Creator
+        Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(14.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text("About NEXUS Studio", style = MaterialTheme.typography.titleMedium)
+                    Text("Made by epic_lucifer45", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                    Text("100% Offline • On-Device Creative & Productivity Suite", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Icon(Icons.Rounded.Verified, contentDescription = "Made by epic_lucifer45", tint = MaterialTheme.colorScheme.primary)
+            }
+        }
     }
 
     if (showJsonDialog) {

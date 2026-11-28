@@ -96,7 +96,7 @@ fun HomeDashboardScreen(
                             shape = RoundedCornerShape(8.dp)
                         ) {
                             Text(
-                                "PURE OFFLINE • ON-DEVICE ONLY",
+                                "PURE OFFLINE • MADE BY epic_lucifer45",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = Color(0xFFFDF6EC),
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)

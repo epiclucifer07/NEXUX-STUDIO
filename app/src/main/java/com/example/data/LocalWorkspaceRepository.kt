@@ -85,7 +85,7 @@ class LocalWorkspaceRepository(
                 - Audio tools support **MP3** and **WAV** cleanly without clutter.
                 - Video tools focus on **MP4, MKV, MOV, MPEG, and WEBM**.
                 
-                > Everything is stored locally on your device.
+                > Made by **epic_lucifer45** — everything is stored locally on your device.
             """.trimIndent(),
             isFavorite = true
         )
@@ -408,7 +408,7 @@ class LocalWorkspaceRepository(
             textSize = 14f
             isAntiAlias = true
         }
-        canvas.drawText("Quick Start & Offline PDF Workspace Guide", 48f, 110f, subPaint)
+        canvas.drawText("Made by epic_lucifer45 • Offline PDF Workspace Guide", 48f, 110f, subPaint)
 
         val bodyPaint = Paint().apply {
             color = Color.rgb(30, 41, 59)

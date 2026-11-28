@@ -15,7 +15,7 @@ object StudioCatalog {
             description = "Structured report with summary, findings, and next steps.",
             starterContent = """
                 # Project Status Report
-                **Author:** Studio Member  
+                **Author:** epic_lucifer45  
                 **Date:** Local Draft
                 
                 ## 1. Executive Summary
@@ -59,8 +59,8 @@ object StudioCatalog {
             targetTab = StudioTab.DOCUMENTS,
             description = "Crisp one-page CV with experience, skills, and education.",
             starterContent = """
-                # Alex Rivera
-                Product Designer & Developer • Local Portfolio
+                # epic_lucifer45
+                Creator & Developer • Local Portfolio
                 
                 ## Experience
                 **Senior Creator — Digital Studio (2023–Present)**
