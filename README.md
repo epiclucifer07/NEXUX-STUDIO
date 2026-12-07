@@ -129,8 +129,8 @@ Built with **Kotlin** and **Jetpack Compose (Material Design 3)**, NEXUS Studio 
 
 ### Developers (Build from Source)
 ```bash
-git clone https://github.com/epiclucifer07/nexus-studio.git
-cd nexus-studio
+git clone https://github.com/epiclucifer07/NEXUX-STUDIO.git
+cd NEXUX-STUDIO
 keytool -genkeypair -v -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 
 # Run pure JVM unit tests
