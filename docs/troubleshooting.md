@@ -3,10 +3,12 @@
 ## Build & Setup Issues
 
 ### `debug.keystore` missing during local CLI builds
-Restore the included debug keystore before running Gradle:
+The repository does not include a debug keystore. Generate one locally with the alias and password expected by the debug build:
 ```bash
-base64 -d debug.keystore.base64 > debug.keystore
+keytool -genkeypair -v -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 ```
+
+Keep the generated keystore local; the repository ignores keystore files.
 
 ### Gradle / Robolectric fails in an offline container
 Robolectric downloads SDK JARs on first run. To run pure JVM unit tests completely offline:
